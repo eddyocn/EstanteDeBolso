@@ -1,0 +1,16 @@
+<resources>
+    <color name="fundo_app">#F7F5EF</color>
+    <color name="superficie">#FFFFFF</color>
+    <color name="verde_floresta">#285C4D</color>
+    <color name="verde_profundo">#173F35</color>
+    <color name="verde_claro">#E3F0E9</color>
+    <color name="terracota">#C56A45</color>
+    <color name="texto_principal">#202A26</color>
+    <color name="texto_secundario">#68736E</color>
+    <color name="borda_suave">#E8E6DE</color>
+    <color name="status_lido_texto">#286348</color>
+    <color name="status_lido_fundo">#E3F0E9</color>
+    <color name="status_nao_lido_texto">#89522C</color>
+    <color name="status_nao_lido_fundo">#F8EBDD</color>
+    <color name="branco">#FFFFFF</color>
+</resources>

@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.EstanteDeBolso" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/verde_floresta</item>
+        <item name="colorOnPrimary">@color/branco</item>
+        <item name="colorSecondary">@color/terracota</item>
+        <item name="android:colorBackground">@color/fundo_app</item>
+        <item name="android:statusBarColor">@color/fundo_app</item>
+        <item name="android:navigationBarColor">@color/fundo_app</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
